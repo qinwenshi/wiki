@@ -98,6 +98,7 @@ const NAV = [
       { slug: '信息网络政治学', label: '信息网络政治学' },
       { slug: '沃尔玛经营哲学', label: '沃尔玛经营哲学' },
       { slug: '系统思考', label: '系统思考（彼得·圣吉）' },
+      { slug: '腾讯经营判断与产品方法', label: '腾讯经营判断与产品方法' },
       { slug: '学习科学方法论', label: '学习科学方法论' },
       { slug: '可用性测试', label: '可用性测试' },
       { slug: 'Cordis插件架构', label: 'Cordis 插件架构' },
@@ -174,6 +175,7 @@ const NAV = [
       { slug: '点石成金', label: '点石成金（Steve Krug）' },
       { slug: '领导最后吃饭', label: '领导最后吃饭（Simon Sinek）' },
       { slug: '自私的基因', label: '自私的基因（理查德·道金斯）' },
+      { slug: '腾讯传', label: '腾讯传（吴晓波）' },
     ],
   },
   {
