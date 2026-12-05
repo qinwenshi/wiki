@@ -65,6 +65,7 @@ const NAV = [
       { slug: '用户价值模型', label: '用户价值模型' },
       { slug: '别让我思考原则', label: '别让我思考原则' },
       { slug: '安全圈领导哲学', label: '安全圈领导哲学' },
+      { slug: '基因视角', label: '基因视角' },
       { slug: '逻辑思维框架', label: '逻辑思维框架' },
       { slug: '产品思维', label: '产品思维' },
       { slug: '吴军投资观', label: '吴军投资观' },
@@ -125,6 +126,8 @@ const NAV = [
       { slug: '卷积神经网络', label: '卷积神经网络' },
       { slug: '注意力机制与Transformer', label: '注意力机制与Transformer' },
       { slug: '依赖注入与控制反转', label: '依赖注入与控制反转' },
+      { slug: '进化稳定策略', label: '进化稳定策略' },
+      { slug: '模因', label: '模因' },
     ],
   },
   {
@@ -170,6 +173,7 @@ const NAV = [
       { slug: '复杂社会的崩溃', label: '复杂社会的崩溃（泰恩特）' },
       { slug: '点石成金', label: '点石成金（Steve Krug）' },
       { slug: '领导最后吃饭', label: '领导最后吃饭（Simon Sinek）' },
+      { slug: '自私的基因', label: '自私的基因（理查德·道金斯）' },
     ],
   },
   {
